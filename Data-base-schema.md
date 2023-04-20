@@ -9,6 +9,7 @@ classDiagram
         -email: text NN UQ
         #password: text NN UQ
         -created_at: int NN
+        +Name: text
     }
     class people{
         -id: int PK NN UQ AI
