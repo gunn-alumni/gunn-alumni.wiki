@@ -38,6 +38,8 @@ classDiagram
     class roles
     class states
     people ..|> users: contains
-    people --|> classes: 
+    users --|> people: are
+    people .. classes: linked(some)
+    people -- roles : linked(each)
 
 ```
