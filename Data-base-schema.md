@@ -16,11 +16,14 @@ classDiagram
         - email: text NN UQ
         # password: text NN UQ
         - created_at: int NN
-        + name: text
+        + name: text NN
         + preferred_name: text
         + pfp: text
         || current_location: text
-        || phone_num
+        || phone_num: int
+        || email: text
+        + bio: text
+        + social_media: text
     }
     class people{
         - id: int PK NN UQ AI
@@ -28,7 +31,9 @@ classDiagram
         - name: text NN
         - grad_year: int NN
     }
-    class classes
+    class classes{
+
+    }
     class roles
     class states
 
