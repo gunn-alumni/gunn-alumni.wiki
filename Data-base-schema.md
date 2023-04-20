@@ -2,6 +2,12 @@
 ---
 title: Bank example
 ---
+
+%% + Public
+%% - Private
+%% # Protected
+%% ~ Package/Internal
+
 classDiagram
     class users{
         -id: int PK NN UQ AI
@@ -9,7 +15,10 @@ classDiagram
         -email: text NN UQ
         #password: text NN UQ
         -created_at: int NN
-        +Name: text
+        +name: text
+        +preferred_name: text
+        +pfp: text
+        -/+current_location: text
     }
     class people{
         -id: int PK NN UQ AI
