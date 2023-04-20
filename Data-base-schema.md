@@ -16,7 +16,6 @@ classDiagram
         - email: text NN UQ
         # password: text NN UQ
         - created_at: int NN
-        + name: text NN
         + preferred_name: text
         + pfp: text
         || current_location: text
@@ -28,13 +27,17 @@ classDiagram
     class people{
         - id: int PK NN UQ AI
         - user_id: int
-        - name: text NN
-        - grad_year: int NN
+        + name: text NN
+        + grad_year: int
+        + start_year: int
+        + end_year: int
     }
     class classes{
 
     }
     class roles
     class states
+    
+    people <|.. users: contains
 
 ```
