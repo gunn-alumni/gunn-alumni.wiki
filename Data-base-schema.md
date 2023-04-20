@@ -4,18 +4,17 @@ title: Bank example
 ---
 classDiagram
     class users{
-        - int id PK NN UQ AI
-        - int user_id
-        - text email
-        # text password
-        - int created_at
+        -id: int PK NN UQ AI
+        -user_id: int NN UQ
+        -email: text NN UQ
+        #password: text NN UQ
+        -created_at: int NN
     }
     class people{
-        int id
-        int user_id 
-        text email
-        text password
-        int created_at
+        -id: int PK NN UQ AI
+        -user_id: int
+        -name: text NN
+        -grad_year: int NN
     }
     class classes
     class roles
