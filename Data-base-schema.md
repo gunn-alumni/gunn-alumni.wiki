@@ -37,7 +37,6 @@ classDiagram
     }
     class roles
     class states
-    
-    people <|.. users: contains
+    people ..|> users: contains
 
 ```
