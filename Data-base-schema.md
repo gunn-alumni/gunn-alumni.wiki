@@ -8,6 +8,10 @@ title: Bank example
 %% # Protected
 %% ~ Package/Internal
 %% || depend on user whether private or public
+%% PK = primary key
+%% NN = not null
+%% UQ = unique
+%% AI = automatic increment
 
 classDiagram
     class users{
