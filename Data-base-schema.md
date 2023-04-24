@@ -37,10 +37,22 @@ classDiagram
         + end_year: int
     }
     class classes{
-
+        + year: int NN UQ AI
+        + president_name: text
+        + contact_info: text
     }
-    class roles
-    class states
+%% all of these stores user_id
+    class roles{
+        - student: int NN UQ
+        - teacher: int NN UQ
+        - coach: int NN UQ
+        - staff: int NN UQ
+        - dev: int NN UQ
+        - admin: int NN UQ
+    }
+    class states{
+        
+    }
     people ..|> users: contains
     users --|> people: are
     people .. classes: linked(some)
