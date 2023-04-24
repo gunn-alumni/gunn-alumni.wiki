@@ -24,7 +24,7 @@ classDiagram
         + pfp: text
         || current_location: text
         || phone_num: int
-        || email: text
+        || email_display: text
         + bio: text
         + social_media: text
     }
