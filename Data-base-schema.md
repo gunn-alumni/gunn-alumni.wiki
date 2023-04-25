@@ -14,11 +14,13 @@ title: db schema
 %% AI = automatic increment
 
 classDiagram
-    class users{
-        - id: int PK NN UQ AI
-        - user_id: int NN UQ
+    class auth_users{
         - email: text NN UQ
         # password: text NN UQ
+    }
+    class profile{
+        - index: int PK NN UQ AI
+        - id: uuid NN UQ
         - created_at: int NN
         + preferred_name: text
         + pfp: text
@@ -29,12 +31,10 @@ classDiagram
         + social_media: text
     }
     class people{
-        - id: int PK NN UQ AI
-        - user_id: int
+        - index: int PK NN UQ AI
+        - id: uuid
         + name: text NN
         + grad_year: int
-        + start_year: int
-        + end_year: int
     }
     class classes{
         + year: int NN UQ AI
@@ -57,5 +57,6 @@ classDiagram
     users --|> people: are
     people .. classes: linked(some)
     people -- roles : linked(each)
+    users --|> auth_users: reference
 
 ```
