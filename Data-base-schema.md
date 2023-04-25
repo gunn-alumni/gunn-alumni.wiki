@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Bank example
+title: db schema
 ---
 
 %% + Public
