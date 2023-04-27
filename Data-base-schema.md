@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: db schema
+title: DB Schema
 ---
 
 %% + Public
@@ -35,28 +35,17 @@ classDiagram
         - id: uuid
         + name: text NN
         + grad_year: int
+        + roles: [text]
     }
     class classes{
-        + year: int NN UQ AI
-        + president_name: text
+        - index: int PK NN UQ AI
+        + year: int NN UQ
+        + president_name: people_index
         + contact_info: text
     }
-%% all of these stores user_id
-    class roles{
-        - student: int NN UQ
-        - teacher: int NN UQ
-        - coach: int NN UQ
-        - staff: int NN UQ
-        - dev: int NN UQ
-        - admin: int NN UQ
-    }
-    class states{
-        
-    }
-    people ..|> profile: contains
+    people ..o profile: could be
     profile --|> people: are
     people .. classes: linked(some)
-    people -- roles : linked(each)
     profile --|> auth_users: reference
 
 ```
