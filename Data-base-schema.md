@@ -29,6 +29,7 @@ classDiagram
         || email_display: text
         + bio: text
         + social_media: text
+        verified: BOOL
     }
     class people{
         - index: int PK NN UQ AI
