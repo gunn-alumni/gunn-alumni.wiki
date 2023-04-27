@@ -53,10 +53,10 @@ classDiagram
     class states{
         
     }
-    people ..|> users: contains
-    users --|> people: are
+    people ..|> profile: contains
+    profile --|> people: are
     people .. classes: linked(some)
     people -- roles : linked(each)
-    users --|> auth_users: reference
+    profile --|> auth_users: reference
 
 ```
