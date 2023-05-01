@@ -22,6 +22,7 @@ gitGraph
     merge dev
     checkout changes2
     commit
+    commit
     checkout dev
     merge changes2
     checkout main
