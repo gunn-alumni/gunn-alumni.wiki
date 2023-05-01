@@ -8,8 +8,23 @@ gitGraph
     commit
     commit
     branch dev
+    checkout dev
     commit
     commit
+    branch changes1
+    branch changes2
+    checkout changes1
+    commit
+    commit
+    checkout dev
+    merge changes1
     checkout main
-    branch supa
-    branch "navbar-redesign"
+    merge dev
+    checkout changes2
+    commit
+    checkout dev
+    merge changes2
+    checkout main
+    merge dev
+
+    
