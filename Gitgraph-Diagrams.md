@@ -1,6 +1,15 @@
-```Mermaid
+```mermaid
 ---
-Gitgraph Diagrams
+title: Gitgraph Diagrams
 ---
 
-gitgraph
+gitGraph
+    commit
+    commit
+    commit
+    branch dev
+    commit
+    commit
+    checkout main
+    branch supa
+    branch "navbar-redesign"
