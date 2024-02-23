@@ -1,3 +1,3 @@
-# You can create a custom sidebar for quick access and organization
+# Quick Access
 
-But folders aren't a thing.
+[[DB Schema|Data base schema]]
